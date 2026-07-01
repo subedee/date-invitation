@@ -1,0 +1,41 @@
+
+{
+  "firstQuestion": [
+    "Will you go on a date with me?",
+    "Can I take you out on a special date?",
+    "Hey… can I have a date with you?",
+    "Would you make my day and go on a date with me?",
+    "Carrot thinks we should go on a date... will you?",
+    "I was thinking... flowers, momos, and you? Date?",
+    "One little date with me?",
+    "Can I plan a cute date for us?"
+  ],
+
+  "noQuestions": [
+    "Are you sure? Carrot is judging you right now...",
+    "Carrot said this is a bad idea to say NO",
+    "What if I bring your favorite flowers?",
+    "Imagine eating momos together on a date...",
+    "Just one date… I promise it'll be cute",
+    "I already picked the flowers for you...",
+    "Think again... soft music + flowers + you",
+    "Carrot is disappointed in this NO 😢",
+    "What if I get you unlimited momos?",
+    "You + me + flowers = perfect combination",
+    "Just imagine the vibe... say yes?",
+    "Carrot is literally staring at you...",
+    "This NO is getting smaller emotionally...",
+    "Last chance before Carrot intervenes..."
+  ],
+
+  "yesMessages": [
+    "😏 I knew you'd say yes...",
+    "🐱 Carrot already approved this relationship",
+    "💖 I knew you secretly wanted this date",
+    "🌸 Good choice... flowers incoming soon",
+    "🥟 Now I can finally plan momos with you",
+    "❤️ I was just waiting for your YES",
+    "✨ See? That wasn’t so hard, was it?"
+  ]
+
+}
